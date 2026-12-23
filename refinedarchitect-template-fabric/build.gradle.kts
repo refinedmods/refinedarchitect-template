@@ -18,8 +18,8 @@ base {
     archivesName.set("refinedarchitect-template-fabric")
 }
 
-val commonJava by configurations.existing
-val commonResources by configurations.existing
+val commonJava = configurations.named("commonJava")
+val commonResources = configurations.named("commonResources")
 
 dependencies {
     compileOnly(project(":refinedarchitect-template-common"))
