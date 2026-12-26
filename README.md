@@ -65,6 +65,7 @@ A template utilizing [Refined Architect](https://github.com/refinedmods/refineda
 
 - Add a repository webhook for Discord announcements.
   - Content type: `application/json`.
+- The webhook URL from Discord must have the suffix `/github`. 
 - Events:
   - Branch or tag creation
   - Forks
